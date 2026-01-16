@@ -1,0 +1,53 @@
+Feature Requirements
+1. Authentication & User Accounts (15 marks)
+[ ] Sign up with email/password
+[ ] Login/logout functionality
+[ ] Password reset flow
+[ ] User profile screen (name, avatar)
+[ ] Session persistence (stay logged in)
+
+
+2. Quote Browsing & Discovery (20 marks)
+[ ] Home feed displaying quotes (paginated or infinite scroll)
+[ ] Browse quotes by category (minimum 5: Motivation, Love, Success, Wisdom, Humor)
+[ ] Search quotes by keyword
+[ ] Search/filter by author
+[ ] Pull-to-refresh functionality
+[ ] Loading states and empty states handled gracefully
+
+3. Favorites & Collections (15 marks)
+[ ] Save quotes to favorites (heart/bookmark)
+[ ] View all favorited quotes in a dedicated screen
+[ ] Create custom collections (e.g., "Morning Motivation", "Work Quotes")
+[ ] Add/remove quotes from collections
+[ ] Cloud sync — favorites persist across devices when logged in
+
+4. Daily Quote & Notifications (10 marks)
+[ ] "Quote of the Day" prominently displayed on home screen
+[ ] Quote of the day changes daily (server-side or local logic)
+[ ] Local push notification for daily quote
+[ ] User can set preferred notification time in settings
+Tech: Local notifications (iOS/)
+5. Sharing & Export (10 marks)
+[ ] Share quote as text via system share sheet
+[ ] Generate shareable quote card (quote + author on styled background)
+[ ] Save quote card as image to device
+[ ] At least 3 different card styles/templates to choose from
+Tech: Image generation (canvas/view snapshot)
+6. Personalization & Settings (10 marks)
+[ ] Dark mode / Light mode toggle
+[ ] At least 2 additional themes or accent colors
+[ ] Font size adjustment for quotes
+[ ] Settings persist locally and sync to user profile
+7. Widget (10 marks)
+[ ] Home screen widget displaying current quote of the day
+[ ] Widget updates daily
+[ ] Tapping widget opens the app to that quote
+Tech: iOS WidgetKit 
+
+8. Code Quality & Architecture (10 marks)
+[ ] Clean project structure (separation of concerns)
+[ ] Consistent naming conventions
+[ ] No hardcoded strings (use constants/localization)
+[ ] Error handling throughout
+[ ] README with clear setup instructions
