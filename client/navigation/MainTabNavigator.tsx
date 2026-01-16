@@ -3,12 +3,16 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { Feather } from "@expo/vector-icons";
 import { BlurView } from "expo-blur";
 import { Platform, StyleSheet } from "react-native";
-import HomeStackNavigator from "@/navigation/HomeStackNavigator";
+import DiscoverStackNavigator from "@/navigation/DiscoverStackNavigator";
+import CollectionsStackNavigator from "@/navigation/CollectionsStackNavigator";
+import DailyStackNavigator from "@/navigation/DailyStackNavigator";
 import ProfileStackNavigator from "@/navigation/ProfileStackNavigator";
 import { useTheme } from "@/hooks/useTheme";
 
 export type MainTabParamList = {
-  HomeTab: undefined;
+  DiscoverTab: undefined;
+  CollectionsTab: undefined;
+  DailyTab: undefined;
   ProfileTab: undefined;
 };
 
@@ -19,9 +23,9 @@ export default function MainTabNavigator() {
 
   return (
     <Tab.Navigator
-      initialRouteName="HomeTab"
+      initialRouteName="DiscoverTab"
       screenOptions={{
-        tabBarActiveTintColor: theme.tabIconSelected,
+        tabBarActiveTintColor: theme.accent,
         tabBarInactiveTintColor: theme.tabIconDefault,
         tabBarStyle: {
           position: "absolute",
@@ -44,12 +48,32 @@ export default function MainTabNavigator() {
       }}
     >
       <Tab.Screen
-        name="HomeTab"
-        component={HomeStackNavigator}
+        name="DiscoverTab"
+        component={DiscoverStackNavigator}
         options={{
-          title: "Home",
+          title: "Discover",
           tabBarIcon: ({ color, size }) => (
-            <Feather name="home" size={size} color={color} />
+            <Feather name="compass" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tab.Screen
+        name="CollectionsTab"
+        component={CollectionsStackNavigator}
+        options={{
+          title: "Collections",
+          tabBarIcon: ({ color, size }) => (
+            <Feather name="folder" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tab.Screen
+        name="DailyTab"
+        component={DailyStackNavigator}
+        options={{
+          title: "Daily",
+          tabBarIcon: ({ color, size }) => (
+            <Feather name="sun" size={size} color={color} />
           ),
         }}
       />
